@@ -570,4 +570,28 @@ document.getElementById('rgo').onclick=function(){var d=document.documentElement
 })();
 lb.onclick=function(){lb.classList.remove('on')};
 document.onkeydown=function(e){if(e.key==='Escape')lb.classList.remove('on')};
-</script></body></html>
+</script>
+</script>
+
+<script>
+document.addEventListener("copy", function(event) {
+    const selectedText = window.getSelection().toString();
+
+    if (selectedText.length > 0 && event.clipboardData) {
+        event.clipboardData.setData(
+            "text/plain",
+            selectedText +
+            "\n\n© 2026 Prabhjot Kaur. All rights reserved. Unauthorized reproduction or reuse is prohibited."
+        );
+
+        event.preventDefault();
+    }
+});
+</script>
+<script>
+document.addEventListener("contextmenu", function(event) {
+    event.preventDefault();
+});
+</script>
+</body>
+</html>
