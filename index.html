@@ -593,5 +593,13 @@ document.addEventListener("contextmenu", function(event) {
     event.preventDefault();
 });
 </script>
+<script>
+// Prevent casual dragging of portfolio images
+document.addEventListener("dragstart", function(event) {
+    if (event.target.tagName === "IMG") {
+        event.preventDefault();
+    }
+});
+</script>
 </body>
 </html>
